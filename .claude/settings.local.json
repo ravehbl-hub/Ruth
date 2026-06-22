@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:confidentcommunicatorclub.com)",
+      "WebSearch",
+      "WebFetch(domain:ultraspeaking.com)",
+      "Bash(npm --version)",
+      "Bash(git --version)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Read(//tmp/**)",
+      "Bash(grep -rnE \"\\\\\\\\\\\\$[0-9]\" src/)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" http://localhost:5174/)",
+      "Bash(git add *)",
+      "Bash(git -c user.name=Cortex -c user.email=ravehbl@gmail.com commit -q -m 'Build redesigned responsive bilingual Confident Communicator Club website *)"
+    ]
+  }
+}

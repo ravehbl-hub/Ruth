@@ -1,0 +1,42 @@
+// "The Confidence Arc" — signature brand gesture.
+// Real Ruth photo in a rounded frame with a soft gold organic blob offset behind it.
+// Hero mirrors bottom-right; About mirrors bottom-left.
+export function PhotoArc({
+  src,
+  alt,
+  chipLabel,
+  offset = 'right',
+}: {
+  src: string;
+  alt: string;
+  chipLabel?: string;
+  offset?: 'right' | 'left';
+}) {
+  const blobPosition =
+    offset === 'right' ? 'right-[-16px] bottom-[-16px]' : 'left-[-16px] bottom-[-16px]';
+  const chipPosition = offset === 'right' ? 'left-4 bottom-4' : 'right-4 bottom-4';
+
+  return (
+    <div className="relative mx-auto w-full max-w-sm">
+      {/* gold organic arc behind the photo */}
+      <div
+        aria-hidden
+        className={`absolute -z-10 h-[88%] w-[88%] rounded-[42%_58%_60%_40%/45%_45%_55%_55%] bg-gold-200 ${blobPosition}`}
+      />
+      <img
+        src={src}
+        alt={alt}
+        loading="lazy"
+        className="aspect-[4/5] w-full rounded-2xl object-cover shadow-lg ring-1 ring-white/60"
+      />
+      {chipLabel ? (
+        <span
+          className={`absolute ${chipPosition} inline-flex items-center gap-1.5 rounded-pill bg-white px-4 py-2 text-sm font-semibold text-teal-700 shadow-md`}
+        >
+          <span aria-hidden className="h-2 w-2 rounded-full bg-gold-400" />
+          {chipLabel}
+        </span>
+      ) : null}
+    </div>
+  );
+}
