@@ -1,4 +1,5 @@
 import type { AnchorHTMLAttributes, ButtonHTMLAttributes, ReactNode } from 'react';
+import { Link, type LinkProps } from 'react-router-dom';
 
 type Variant = 'primary' | 'secondary' | 'ghost';
 type Size = 'default' | 'sm';
@@ -31,10 +32,26 @@ type ButtonAsButton = CommonProps &
   ButtonHTMLAttributes<HTMLButtonElement> & { as?: 'button' };
 type ButtonAsLink = CommonProps &
   AnchorHTMLAttributes<HTMLAnchorElement> & { as: 'a' };
+// `as="link"` routes client-side; use it for in-app destinations, `as="a"` for external URLs.
+type ButtonAsRouterLink = CommonProps & Omit<LinkProps, 'className'> & { as: 'link' };
 
-export function Button(props: ButtonAsButton | ButtonAsLink) {
+export function Button(props: ButtonAsButton | ButtonAsLink | ButtonAsRouterLink) {
   const { variant = 'primary', size = 'default', className = '', children } = props;
   const classes = `${baseClasses} ${sizeClasses[size]} ${variantClasses[variant]} ${className}`;
+
+  if (props.as === 'link') {
+    const { variant: _v, size: _s, className: _c, children: _ch, as: _a, ...rest } = props;
+    void _v;
+    void _s;
+    void _c;
+    void _ch;
+    void _a;
+    return (
+      <Link className={classes} {...rest}>
+        {children}
+      </Link>
+    );
+  }
 
   if (props.as === 'a') {
     const { variant: _v, size: _s, className: _c, children: _ch, as: _a, ...rest } =

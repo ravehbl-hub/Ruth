@@ -18,13 +18,13 @@ export function SectionHeading({
   tone = 'dark',
 }: SectionHeadingProps) {
   const alignClasses =
-    align === 'center' ? 'mx-auto text-center items-center' : 'items-start text-left';
+    align === 'center' ? 'mx-auto text-center items-center' : 'items-start text-start';
   const titleColor = tone === 'light' ? 'text-white' : 'text-teal-700';
   const introColor = tone === 'light' ? 'text-teal-50/90' : 'text-slate';
 
   return (
     <div className={`flex max-w-2xl flex-col ${alignClasses} ${className}`}>
-      <p className="eyebrow mb-3 inline-flex items-center before:mr-2 before:inline-block before:h-px before:w-6 before:bg-gold-400 before:align-middle">
+      <p className="eyebrow mb-3 inline-flex items-center before:me-2 before:inline-block before:h-px before:w-6 before:bg-gold-400 before:align-middle">
         {eyebrow}
       </p>
       <h2

@@ -18,12 +18,13 @@ export function TrustBar() {
           {stats.map((stat, i) => (
             <div
               key={stat.label}
-              className={`flex flex-col items-center gap-1 text-center ${
+              className={`flex min-w-0 flex-col items-center gap-1 px-2 text-center ${
                 i === stats.length - 1 ? 'col-span-2 md:col-span-1' : ''
               }`}
             >
               <dt className="sr-only">{stat.label}</dt>
-              <dd className="font-display text-3xl font-semibold text-gold-300 md:text-4xl">
+              {/* Values range from "3" to "Simultaneous" — fluid size keeps the longest on one line. */}
+              <dd className="whitespace-nowrap font-display text-[clamp(0.95rem,2vw,1.875rem)] font-semibold leading-tight text-gold-300">
                 {stat.value}
               </dd>
               <p className="text-sm text-teal-50/90">{stat.label}</p>

@@ -9,10 +9,11 @@ import {
 } from 'react';
 import en, { type Dictionary } from './en';
 import es from './es';
+import he from './he';
 
-export type Lang = 'en' | 'es';
+export type Lang = 'en' | 'es' | 'he';
 
-const dictionaries: Record<Lang, Dictionary> = { en, es };
+const dictionaries: Record<Lang, Dictionary> = { en, es, he };
 const STORAGE_KEY = 'ccc-lang';
 
 interface LanguageContextValue {
@@ -26,16 +27,20 @@ const LanguageContext = createContext<LanguageContextValue | undefined>(undefine
 function detectInitialLang(): Lang {
   if (typeof window === 'undefined') return 'en';
   const stored = window.localStorage.getItem(STORAGE_KEY);
-  if (stored === 'en' || stored === 'es') return stored;
-  const nav = window.navigator.language || '';
-  return nav.toLowerCase().startsWith('es') ? 'es' : 'en';
+  if (stored === 'en' || stored === 'es' || stored === 'he') return stored;
+  const nav = (window.navigator.language || '').toLowerCase();
+  if (nav.startsWith('es')) return 'es';
+  // Hebrew reports as 'he' on modern browsers, but legacy codes still surface 'iw'.
+  if (nav.startsWith('he') || nav.startsWith('iw')) return 'he';
+  return 'en';
 }
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [lang, setLangState] = useState<Lang>(() => detectInitialLang());
 
   useEffect(() => {
-    document.documentElement.lang = lang;
+    document.documentElement.lang = dictionaries[lang].meta.htmlLang;
+    document.documentElement.dir = dictionaries[lang].meta.dir;
     try {
       window.localStorage.setItem(STORAGE_KEY, lang);
     } catch {

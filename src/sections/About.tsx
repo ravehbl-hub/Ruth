@@ -20,6 +20,8 @@ export function About() {
               alt={t.about.photoAlt}
               chipLabel={t.about.chip}
               offset="left"
+              // Source is 547x1155 — far taller than 4:5, so anchor the crop to keep her head in frame.
+              focus="top"
             />
           </Reveal>
           <Reveal delay={70}>

@@ -29,6 +29,7 @@ export function LanguageToggle({ className = '' }: { className?: string }) {
     >
       {option('en', t.language.en)}
       {option('es', t.language.es)}
+      {option('he', t.language.he)}
     </div>
   );
 }

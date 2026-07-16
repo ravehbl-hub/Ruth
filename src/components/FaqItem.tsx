@@ -16,7 +16,7 @@ export function FaqItem({ question, answer }: { question: string; answer: string
           aria-expanded={open}
           aria-controls={panelId}
           onClick={() => setOpen((v) => !v)}
-          className="flex w-full items-center justify-between gap-4 py-5 text-left font-display text-lg text-ink transition-colors hover:text-teal-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 rounded"
+          className="flex w-full items-center justify-between gap-4 py-5 text-start font-display text-lg text-ink transition-colors hover:text-teal-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 rounded"
         >
           <span>{question}</span>
           <ChevronDownIcon

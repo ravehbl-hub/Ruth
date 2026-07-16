@@ -1,13 +1,12 @@
 import { useLanguage } from '../i18n/LanguageProvider';
-import { NAV_ITEMS, SOCIALS, CONTACT_EMAIL } from '../lib/constants';
+import { SECONDARY_NAV_ITEMS, SOCIALS, CONTACT_EMAIL } from '../lib/constants';
 import { Container } from './Container';
-import { FacebookIcon, InstagramIcon, LinkedinIcon } from './Icon';
+import { InstagramIcon, LinkedinIcon } from './Icon';
 
 export function Footer() {
   const { t } = useLanguage();
 
   const socials = [
-    { href: SOCIALS.facebook, label: t.footer.facebook, Icon: FacebookIcon },
     { href: SOCIALS.instagram, label: t.footer.instagram, Icon: InstagramIcon },
     { href: SOCIALS.linkedin, label: t.footer.linkedin, Icon: LinkedinIcon },
   ];
@@ -59,10 +58,10 @@ export function Footer() {
               {t.footer.navTitle}
             </p>
             <ul className="space-y-2.5">
-              {NAV_ITEMS.map((item) => (
+              {SECONDARY_NAV_ITEMS.map((item) => (
                 <li key={item.id}>
                   <a
-                    href={`#${item.id}`}
+                    href={`/#${item.id}`}
                     className="text-sm text-teal-50/90 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 rounded"
                   >
                     {t.nav[item.key]}

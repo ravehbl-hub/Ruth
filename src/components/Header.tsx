@@ -30,7 +30,7 @@ export function Header() {
       <Container>
         <div className="flex h-16 items-center justify-between md:h-20">
           <a
-            href="#top"
+            href="/"
             aria-label={t.nav.home}
             className="flex items-center gap-2 rounded-pill focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2"
           >
@@ -50,7 +50,7 @@ export function Header() {
             {NAV_ITEMS.map((item) => (
               <a
                 key={item.id}
-                href={`#${item.id}`}
+                href={`/#${item.id}`}
                 className="text-sm font-medium text-slate transition-colors hover:text-teal-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 rounded"
               >
                 {t.nav[item.key]}

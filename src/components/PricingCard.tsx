@@ -27,7 +27,7 @@ export function PricingCard({
       }`}
     >
       {featured ? (
-        <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-pill bg-gold-400 px-3 py-1 text-xs font-bold uppercase tracking-wider text-ink shadow-sm">
+        <span className="absolute -top-3 start-1/2 -translate-x-1/2 rtl:translate-x-1/2 rounded-pill bg-gold-400 px-3 py-1 text-xs font-bold uppercase tracking-wider text-ink shadow-sm">
           {t.pricing.mostPopular}
         </span>
       ) : null}
@@ -37,13 +37,7 @@ export function PricingCard({
       </h3>
       <p className="mt-1 text-sm text-muted">{positioning}</p>
 
-      {/* Price placeholder — never a fake number */}
-      <div className="mt-5 flex items-baseline gap-1">
-        <span className="font-display text-4xl text-ink" aria-label={t.pricing.priceAria}>
-          {t.pricing.pricePlaceholder}
-        </span>
-      </div>
-      <p className="mt-1 text-xs text-muted">{t.pricing.priceNote}</p>
+      <p className="mt-5 text-xs text-muted">{t.pricing.priceNote}</p>
 
       <p className="mt-6 text-xs font-bold uppercase tracking-wide text-teal-700">
         {t.pricing.whoFor}

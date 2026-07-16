@@ -4,6 +4,7 @@ const en = {
   meta: {
     langName: 'English',
     htmlLang: 'en',
+    dir: 'ltr' as 'ltr' | 'rtl',
   },
   nav: {
     about: 'About',
@@ -22,6 +23,7 @@ const en = {
     groupLabel: 'Language',
     en: 'EN',
     es: 'ES',
+    he: 'HE',
   },
   hero: {
     eyebrow: 'For non-native English speakers',
@@ -32,10 +34,10 @@ const en = {
     getGuide: 'Get the free guide',
     microcopy: 'Free 20-min call · No pressure · EN/ES',
     photoAlt: 'Ruth Enid Gonzalez, communication coach, smiling',
-    chip: '12+ yrs coaching',
+    chip: '14+ yrs coaching',
   },
   trust: {
-    years: { value: '12+', label: 'Years of experience' },
+    years: { value: '14+', label: 'Years of experience' },
     nlp: { value: 'NLP', label: 'Certified practitioner' },
     languages: { value: '3', label: 'Languages spoken' },
     interpreter: { value: 'Simultaneous', label: 'Interpreter' },
@@ -46,7 +48,7 @@ const en = {
   about: {
     eyebrow: 'Meet your coach',
     title: "Hi, I'm Ruth Enid",
-    body: "Hello! I'm Ruth Enid. I help non-native English speakers gain confidence in public speaking. With over 12 years of experience teaching Cultural Quotient (CQ), a background in Neuro-Linguistic Programming (NLP), and experience teaching professionals both English and Spanish, I bring a rare blend of skill to every session. As a presenter, narrator, and simultaneous interpreter in three languages, I connect with people across cultures. I specialize in training individuals to speak authentically and naturally on stage or on camera — spoken and body language — and I support those preparing for job interviews and relocating to English- or Spanish-speaking countries.",
+    body: "Hello! I'm Ruth Enid. I help non-native English speakers gain confidence in public speaking. With over 14 years of experience teaching Cultural Quotient (CQ), a background in Neuro-Linguistic Programming (NLP), and experience teaching professionals both English and Spanish, I bring a rare blend of skill to every session. As a presenter, narrator, and simultaneous interpreter in three languages, I connect with people across cultures. I specialize in training individuals to speak authentically and naturally on stage or on camera — spoken and body language — and I support those preparing for job interviews and relocating to English- or Spanish-speaking countries.",
     photoAlt: 'Ruth Enid Gonzalez teaching at a whiteboard',
     chip: 'NLP certified',
   },
@@ -73,7 +75,7 @@ const en = {
       cultural: {
         title: 'Cultural Adaptation Coaching',
         blurb: 'Navigate your new environment with confidence.',
-        imageAlt: 'Coaching conversation representing cultural adaptation',
+        imageAlt: 'A diverse audience applauding at a live talk',
         features: [
           'Cultural intelligence (CQ)',
           'Cross-cultural communication',
@@ -102,8 +104,6 @@ const en = {
     title: 'Programs that grow with you',
     intro:
       'Every path starts with a free call so we can tailor it to your goals. Pricing is being finalized — book a call and I will walk you through it.',
-    pricePlaceholder: '$—',
-    priceAria: 'Price to be announced',
     priceNote: 'Pricing finalized soon — book a free call',
     whoFor: "Who it's for",
     includes: 'What’s included',
@@ -180,19 +180,29 @@ const en = {
     blurb:
       'Practical techniques to calm nerves, sharpen your message, and sound like yourself — even in a second language.',
     note: 'Free guide. No spam. Unsubscribe anytime.',
-    emailLabel: 'Email address',
-    emailPlaceholder: 'you@example.com',
     submit: 'Get the free guide',
-    success: 'Thanks! Email signup is coming soon — we’ll be in touch.',
-    placeholderNote: 'Email signup is not live yet (placeholder).',
   },
-  booking: {
-    eyebrow: 'Ready when you are',
-    title: 'Book your free 20-minute call',
+  contact: {
+    eyebrow: 'Free resource',
+    title: 'Fill in your contact details',
     blurb:
-      'No pressure, no obligation — just a friendly conversation about where you want your communication to go.',
-    cta: 'Book a free call',
-    note: 'Opens the booking page in a new tab.',
+      'Tell me a little about you and I will send the free confidence guide — and follow up about a free call if you want one.',
+    optional: '(optional)',
+    requiredNote: '* Required fields.',
+    submit: 'Send my details',
+    mailtoNote:
+      'This opens your own email app with the details filled in, ready to send. Nothing is sent from this page.',
+    success: 'Your email app should have opened. If it did not, email rggoruth@gmail.com directly.',
+    mailSubject: 'Contact details from the website',
+    mailIntro: 'Hi Ruth, I would like to get in touch. Here are my details:',
+    fields: {
+      firstName: 'First name',
+      lastName: 'Last name',
+      profession: 'Profession',
+      role: 'Role',
+      email: 'Email',
+      mobile: 'Mobile',
+    },
   },
   faq: {
     eyebrow: 'Good to know',
@@ -224,15 +234,17 @@ const en = {
       },
     ],
   },
+  companies: {
+    title: 'Companies that work with me',
+  },
   footer: {
     promise:
       'Premium, warm, credibility-first communication coaching for non-native English speakers — on stage, on camera, and in interviews.',
     navTitle: 'Explore',
     contactTitle: 'Contact',
-    email: 'ruthenidglez@gmail.com',
+    email: 'rggoruth@gmail.com',
     languageNote: 'Available in English · Disponible en Español',
     followTitle: 'Follow Ruth',
-    facebook: 'Ruth on Facebook',
     instagram: 'Ruth on Instagram',
     linkedin: 'Ruth on LinkedIn',
     rights: '© 2026 Confident Communicator Club. All rights reserved.',

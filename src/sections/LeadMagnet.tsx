@@ -1,6 +1,6 @@
 import { useLanguage } from '../i18n/LanguageProvider';
 import { Container } from '../components/Container';
-import { LeadMagnetForm } from '../components/LeadMagnetForm';
+import { Button } from '../components/Button';
 import { Reveal } from '../components/Reveal';
 
 export function LeadMagnet() {
@@ -17,7 +17,7 @@ export function LeadMagnet() {
           <div className="relative overflow-hidden rounded-2xl bg-teal-700 p-8 text-white md:p-12">
             <div
               aria-hidden
-              className="pointer-events-none absolute right-[-8%] top-[-30%] aspect-square w-[40%] rounded-full bg-gold-400/20 blur-2xl"
+              className="pointer-events-none absolute end-[-8%] top-[-30%] aspect-square w-[40%] rounded-full bg-gold-400/20 blur-2xl"
             />
             <div className="relative grid grid-cols-1 items-center gap-8 lg:grid-cols-2">
               <div>
@@ -31,8 +31,10 @@ export function LeadMagnet() {
                 <p className="mt-4 text-teal-50/90">{t.leadMagnet.blurb}</p>
                 <p className="mt-2 text-xs text-teal-100/80">{t.leadMagnet.note}</p>
               </div>
-              <div>
-                <LeadMagnetForm />
+              <div className="lg:justify-self-end">
+                <Button as="link" to="/contact" variant="primary">
+                  {t.leadMagnet.submit}
+                </Button>
               </div>
             </div>
           </div>

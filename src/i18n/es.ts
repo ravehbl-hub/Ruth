@@ -6,6 +6,7 @@ const es: Dictionary = {
   meta: {
     langName: 'Español',
     htmlLang: 'es',
+    dir: 'ltr',
   },
   nav: {
     about: 'Sobre mí',
@@ -24,6 +25,7 @@ const es: Dictionary = {
     groupLabel: 'Idioma',
     en: 'EN',
     es: 'ES',
+    he: 'HE',
   },
   hero: {
     eyebrow: 'Para hablantes no nativos de inglés',
@@ -34,10 +36,10 @@ const es: Dictionary = {
     getGuide: 'Descarga la guía gratis',
     microcopy: 'Llamada gratis de 20 min · Sin compromiso · EN/ES',
     photoAlt: 'Ruth Enid Gonzalez, coach de comunicación, sonriendo',
-    chip: '12+ años de coaching',
+    chip: '14+ años de coaching',
   },
   trust: {
-    years: { value: '12+', label: 'Años de experiencia' },
+    years: { value: '14+', label: 'Años de experiencia' },
     nlp: { value: 'PNL', label: 'Practicante certificada' },
     languages: { value: '3', label: 'Idiomas que habla' },
     interpreter: { value: 'Simultánea', label: 'Intérprete' },
@@ -48,7 +50,7 @@ const es: Dictionary = {
   about: {
     eyebrow: 'Conoce a tu coach',
     title: 'Hola, soy Ruth Enid',
-    body: '¡Hola! Soy Ruth Enid. Ayudo a hablantes no nativos de inglés a ganar confianza al hablar en público. Con más de 12 años de experiencia enseñando Cociente Cultural (CQ), formación en Programación Neurolingüística (PNL) y experiencia enseñando inglés y español a profesionales, aporto una combinación poco común a cada sesión. Como presentadora, narradora e intérprete simultánea en tres idiomas, conecto con personas de distintas culturas. Me especializo en preparar a las personas para hablar con autenticidad y naturalidad en el escenario o frente a la cámara —tanto con la voz como con el lenguaje corporal— y acompaño a quienes se preparan para entrevistas de trabajo o se mudan a países de habla inglesa o española.',
+    body: '¡Hola! Soy Ruth Enid. Ayudo a hablantes no nativos de inglés a ganar confianza al hablar en público. Con más de 14 años de experiencia enseñando Cociente Cultural (CQ), formación en Programación Neurolingüística (PNL) y experiencia enseñando inglés y español a profesionales, aporto una combinación poco común a cada sesión. Como presentadora, narradora e intérprete simultánea en tres idiomas, conecto con personas de distintas culturas. Me especializo en preparar a las personas para hablar con autenticidad y naturalidad en el escenario o frente a la cámara —tanto con la voz como con el lenguaje corporal— y acompaño a quienes se preparan para entrevistas de trabajo o se mudan a países de habla inglesa o española.',
     photoAlt: 'Ruth Enid Gonzalez enseñando frente a una pizarra',
     chip: 'Certificada en PNL',
   },
@@ -75,7 +77,7 @@ const es: Dictionary = {
       cultural: {
         title: 'Coaching de Adaptación Cultural',
         blurb: 'Navega tu nuevo entorno con confianza.',
-        imageAlt: 'Conversación de coaching que representa la adaptación cultural',
+        imageAlt: 'Un público diverso aplaudiendo en una charla en vivo',
         features: [
           'Inteligencia cultural (CQ)',
           'Comunicación intercultural',
@@ -104,8 +106,6 @@ const es: Dictionary = {
     title: 'Programas que crecen contigo',
     intro:
       'Cada camino comienza con una llamada gratis para adaptarlo a tus objetivos. Estamos finalizando los precios — reserva una llamada y te explico todo.',
-    pricePlaceholder: '$—',
-    priceAria: 'Precio por anunciar',
     priceNote: 'Precios disponibles muy pronto — reserva una llamada gratis',
     whoFor: 'Para quién es',
     includes: 'Qué incluye',
@@ -182,19 +182,30 @@ const es: Dictionary = {
     blurb:
       'Técnicas prácticas para calmar los nervios, afinar tu mensaje y sonar como tú mismo — incluso en un segundo idioma.',
     note: 'Guía gratis. Sin spam. Cancela cuando quieras.',
-    emailLabel: 'Correo electrónico',
-    emailPlaceholder: 'tu@ejemplo.com',
     submit: 'Descarga la guía gratis',
-    success: '¡Gracias! El registro por correo estará disponible pronto — te contactaremos.',
-    placeholderNote: 'El registro por correo aún no está activo (marcador de posición).',
   },
-  booking: {
-    eyebrow: 'Cuando estés listo',
-    title: 'Reserva tu llamada gratis de 20 minutos',
+  contact: {
+    eyebrow: 'Recurso gratuito',
+    title: 'Completa tus datos de contacto',
     blurb:
-      'Sin presión y sin compromiso — solo una conversación amistosa sobre a dónde quieres llevar tu comunicación.',
-    cta: 'Reserva una llamada gratis',
-    note: 'Abre la página de reservas en una pestaña nueva.',
+      'Cuéntame un poco sobre ti y te envío la guía de confianza gratis — y si quieres, te escribo para coordinar una llamada gratuita.',
+    optional: '(opcional)',
+    requiredNote: '* Campos obligatorios.',
+    submit: 'Enviar mis datos',
+    mailtoNote:
+      'Esto abre tu propia aplicación de correo con los datos ya completados, lista para enviar. Desde esta página no se envía nada.',
+    success:
+      'Tu aplicación de correo debería haberse abierto. Si no fue así, escribe directamente a rggoruth@gmail.com.',
+    mailSubject: 'Datos de contacto desde el sitio web',
+    mailIntro: 'Hola Ruth, me gustaría ponerme en contacto. Estos son mis datos:',
+    fields: {
+      firstName: 'Nombre',
+      lastName: 'Apellido',
+      profession: 'Profesión',
+      role: 'Cargo',
+      email: 'Correo electrónico',
+      mobile: 'Móvil',
+    },
   },
   faq: {
     eyebrow: 'Bueno saberlo',
@@ -226,15 +237,17 @@ const es: Dictionary = {
       },
     ],
   },
+  companies: {
+    title: 'Empresas que trabajan conmigo',
+  },
   footer: {
     promise:
       'Coaching de comunicación premium, cercano y centrado en la credibilidad para hablantes no nativos de inglés — en el escenario, frente a la cámara y en entrevistas.',
     navTitle: 'Explorar',
     contactTitle: 'Contacto',
-    email: 'ruthenidglez@gmail.com',
+    email: 'rggoruth@gmail.com',
     languageNote: 'Disponible en Español · Available in English',
     followTitle: 'Sigue a Ruth',
-    facebook: 'Ruth en Facebook',
     instagram: 'Ruth en Instagram',
     linkedin: 'Ruth en LinkedIn',
     rights: '© 2026 Confident Communicator Club. Todos los derechos reservados.',

@@ -6,11 +6,18 @@ export function PhotoArc({
   alt,
   chipLabel,
   offset = 'right',
+  focus = 'center',
+  ratio = 'aspect-[4/5]',
 }: {
   src: string;
   alt: string;
   chipLabel?: string;
   offset?: 'right' | 'left';
+  // Sources taller than the frame get cropped top and bottom; `focus="top"` keeps the subject's
+  // head in frame and takes the crop out of the legs instead.
+  focus?: 'center' | 'top';
+  // Pass the source's own aspect ratio to show the whole photo with no crop and no letterboxing.
+  ratio?: string;
 }) {
   const blobPosition =
     offset === 'right' ? 'right-[-16px] bottom-[-16px]' : 'left-[-16px] bottom-[-16px]';
@@ -27,7 +34,9 @@ export function PhotoArc({
         src={src}
         alt={alt}
         loading="lazy"
-        className="aspect-[4/5] w-full rounded-2xl object-cover shadow-lg ring-1 ring-white/60"
+        className={`${ratio} w-full rounded-2xl object-cover shadow-lg ring-1 ring-white/60 ${
+          focus === 'top' ? 'object-top' : 'object-center'
+        }`}
       />
       {chipLabel ? (
         <span

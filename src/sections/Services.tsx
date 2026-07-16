@@ -18,7 +18,7 @@ export function Services() {
     {
       icon: <GlobeIcon width={22} height={22} />,
       data: items.cultural,
-      image: undefined,
+      image: '/images/service-cultural.webp',
     },
     {
       icon: <BriefcaseIcon width={22} height={22} />,
