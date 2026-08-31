@@ -29,7 +29,7 @@ export function Hero() {
               around the photo (title above, the rest below); on lg it is one column again. */}
           <div className="contents lg:block">
             <div className="order-1">
-              <p className="eyebrow mb-4">{t.hero.eyebrow}</p>
+              <p className="eyebrow mb-4 hidden lg:block">{t.hero.eyebrow}</p>
               <h1
                 id="hero-title"
                 className="font-display font-semibold tracking-[-0.02em] text-ink"
@@ -39,6 +39,7 @@ export function Hero() {
               </h1>
             </div>
             <div className="order-3">
+              <p className="eyebrow mb-4 lg:hidden">{t.hero.eyebrow}</p>
               <p className="max-w-[52ch] text-lg leading-relaxed text-slate md:text-xl lg:mt-5">
                 {t.hero.subhead}
               </p>
