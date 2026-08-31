@@ -4,28 +4,26 @@ import { Container } from '../components/Container';
 import { COMPANIES } from '../lib/constants';
 import { Reveal } from '../components/Reveal';
 
-// Shows the real logo once the file exists at company.logo, and a text wordmark until then.
-// The wordmark is deliberately plain type rather than an approximated logo — a redrawn mark
-// would misrepresent the company's branding.
+// Official logo above the company name. If a logo file is missing the name alone still
+// renders, so a broken asset degrades to plain type rather than a broken image.
 function CompanyMark({ name, logo }: { name: string; logo: string }) {
   const [failed, setFailed] = useState(false);
 
-  if (failed) {
-    return (
-      <span className="text-balance text-center font-display text-sm font-semibold leading-tight text-slate/80 transition-colors duration-200 hover:text-teal-700 md:text-base">
+  return (
+    <span className="group flex flex-col items-center gap-3">
+      {!failed ? (
+        <img
+          src={logo}
+          alt=""
+          loading="lazy"
+          onError={() => setFailed(true)}
+          className="h-10 w-auto max-w-[8rem] object-contain opacity-70 grayscale transition duration-200 group-hover:opacity-100 group-hover:grayscale-0 md:h-12"
+        />
+      ) : null}
+      <span className="text-balance text-center font-display text-sm font-semibold leading-tight text-slate/80 transition-colors duration-200 group-hover:text-teal-700 md:text-base">
         {name}
       </span>
-    );
-  }
-
-  return (
-    <img
-      src={logo}
-      alt={name}
-      loading="lazy"
-      onError={() => setFailed(true)}
-      className="max-h-12 w-auto max-w-[9rem] object-contain opacity-70 grayscale transition duration-200 hover:opacity-100 hover:grayscale-0"
-    />
+    </span>
   );
 }
 
@@ -49,7 +47,7 @@ export function Companies() {
 
           <ul className="mt-8 grid grid-cols-2 items-center gap-x-8 gap-y-10 sm:grid-cols-4 md:mt-10">
             {COMPANIES.map((company) => (
-              <li key={company.name} className="flex h-12 items-center justify-center px-2">
+              <li key={company.name} className="flex items-start justify-center px-2">
                 <CompanyMark name={company.name} logo={company.logo} />
               </li>
             ))}
