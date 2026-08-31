@@ -37,9 +37,9 @@ export function Header() {
             <img
               src="/images/logo.png"
               alt={t.footer.logoAlt}
-              className="h-9 w-auto md:h-10"
-              width={40}
-              height={40}
+              className="h-12 w-auto md:h-14"
+              width={56}
+              height={56}
             />
             <span className="hidden font-display text-lg font-semibold text-teal-700 sm:inline">
               Confident Communicator Club

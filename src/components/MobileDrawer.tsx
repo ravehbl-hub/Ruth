@@ -115,9 +115,9 @@ export function MobileDrawer({
           <img
             src="/images/logo.png"
             alt={t.footer.logoAlt}
-            className="h-9 w-auto"
-            width={36}
-            height={36}
+            className="h-12 w-auto"
+            width={48}
+            height={48}
           />
           <button
             ref={closeBtnRef}
