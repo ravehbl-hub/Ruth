@@ -28,7 +28,7 @@ export function Header() {
       }`}
     >
       <Container>
-        <div className="flex h-16 items-center justify-between md:h-20">
+        <div className="flex h-20 items-center justify-between md:h-24">
           <a
             href="/"
             aria-label={t.nav.home}
@@ -37,9 +37,9 @@ export function Header() {
             <img
               src="/images/logo.png"
               alt={t.footer.logoAlt}
-              className="h-12 w-auto md:h-14"
-              width={56}
-              height={56}
+              className="h-16 w-auto md:h-20"
+              width={80}
+              height={80}
             />
             <span className="hidden font-display text-lg font-semibold text-teal-700 sm:inline">
               Confident Communicator Club
