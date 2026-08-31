@@ -1,5 +1,4 @@
 import { useLanguage } from '../i18n/LanguageProvider';
-import { BOOKING_URL } from '../lib/constants';
 import { Button } from './Button';
 import { CheckIcon } from './Icon';
 
@@ -59,9 +58,7 @@ export function PricingCard({
       <div className="mt-auto pt-7">
         <Button
           as="a"
-          href={BOOKING_URL}
-          target="_blank"
-          rel="noopener noreferrer"
+          href="/contact"
           variant={featured ? 'primary' : 'secondary'}
           className="w-full"
         >

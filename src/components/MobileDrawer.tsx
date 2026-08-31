@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { useLanguage } from '../i18n/LanguageProvider';
-import { SECONDARY_NAV_ITEMS, BOOKING_URL } from '../lib/constants';
+import { SECONDARY_NAV_ITEMS } from '../lib/constants';
 import { Button } from './Button';
 import { LanguageToggle } from './LanguageToggle';
 import { CloseIcon } from './Icon';
@@ -113,7 +113,7 @@ export function MobileDrawer({
       >
         <div className="mb-4 flex items-center justify-between">
           <img
-            src="/images/logo.webp"
+            src="/images/logo.png"
             alt={t.footer.logoAlt}
             className="h-9 w-auto"
             width={36}
@@ -145,7 +145,7 @@ export function MobileDrawer({
 
         <div className="mt-auto flex flex-col gap-4 pt-6">
           <LanguageToggle />
-          <Button as="a" href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="w-full" onClick={onClose}>
+          <Button as="a" href="/contact" className="w-full" onClick={onClose}>
             {t.nav.bookCall}
           </Button>
         </div>

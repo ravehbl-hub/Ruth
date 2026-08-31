@@ -4,6 +4,7 @@ import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { Home } from './pages/Home';
 import { Contact } from './pages/Contact';
+import { Service } from './pages/Service';
 
 export default function App() {
   const { t } = useLanguage();
@@ -21,6 +22,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/services/:slug" element={<Service />} />
         </Routes>
       </main>
       <Footer />

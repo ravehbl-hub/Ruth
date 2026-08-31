@@ -19,7 +19,7 @@ export function Footer() {
           <div>
             <span className="inline-flex items-center gap-2 rounded-md bg-white/95 px-3 py-2">
               <img
-                src="/images/logo.webp"
+                src="/images/logo.png"
                 alt={t.footer.logoAlt}
                 className="h-9 w-auto"
                 width={36}

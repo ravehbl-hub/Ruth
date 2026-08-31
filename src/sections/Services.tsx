@@ -14,16 +14,19 @@ export function Services() {
       icon: <MicIcon width={22} height={22} />,
       data: items.publicSpeaking,
       image: '/images/service-public-speaking.webp',
+      href: '/services/public-speaking',
     },
     {
       icon: <GlobeIcon width={22} height={22} />,
       data: items.cultural,
       image: '/images/service-cultural.webp',
+      href: '/services/cultural-adaptation',
     },
     {
       icon: <BriefcaseIcon width={22} height={22} />,
       data: items.interview,
       image: '/images/service-interview.webp',
+      href: '/services/interview-success',
     },
   ];
 
@@ -51,6 +54,7 @@ export function Services() {
                 features={card.data.features}
                 image={card.image}
                 imageAlt={card.data.imageAlt}
+                href={card.href}
               />
             </Reveal>
           ))}

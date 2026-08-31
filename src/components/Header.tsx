@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLanguage } from '../i18n/LanguageProvider';
-import { NAV_ITEMS, BOOKING_URL } from '../lib/constants';
+import { NAV_ITEMS } from '../lib/constants';
 import { Button } from './Button';
 import { Container } from './Container';
 import { LanguageToggle } from './LanguageToggle';
@@ -35,7 +35,7 @@ export function Header() {
             className="flex items-center gap-2 rounded-pill focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2"
           >
             <img
-              src="/images/logo.webp"
+              src="/images/logo.png"
               alt={t.footer.logoAlt}
               className="h-9 w-auto md:h-10"
               width={40}
@@ -62,9 +62,7 @@ export function Header() {
             <LanguageToggle className="hidden sm:inline-flex" />
             <Button
               as="a"
-              href={BOOKING_URL}
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/contact"
               size="sm"
               className="hidden md:inline-flex"
             >

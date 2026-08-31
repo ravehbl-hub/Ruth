@@ -1,5 +1,4 @@
 import { useLanguage } from '../i18n/LanguageProvider';
-import { BOOKING_URL } from '../lib/constants';
 import { Button } from '../components/Button';
 import { Container } from '../components/Container';
 import { PhotoArc } from '../components/PhotoArc';
@@ -39,7 +38,7 @@ export function Hero() {
               {t.hero.subhead}
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <Button as="a" href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
+              <Button as="a" href="/contact">
                 {t.hero.bookCall}
               </Button>
               <Button as="a" href="/#lead-magnet" variant="ghost">

@@ -1,6 +1,5 @@
 import type { ReactNode } from 'react';
 import { useLanguage } from '../i18n/LanguageProvider';
-import { BOOKING_URL } from '../lib/constants';
 import { CheckIcon, ArrowRightIcon } from './Icon';
 
 export function ServiceCard({
@@ -10,6 +9,7 @@ export function ServiceCard({
   features,
   image,
   imageAlt,
+  href,
 }: {
   icon: ReactNode;
   title: string;
@@ -17,6 +17,7 @@ export function ServiceCard({
   features: string[];
   image?: string;
   imageAlt?: string;
+  href: string;
 }) {
   const { t } = useLanguage();
 
@@ -53,9 +54,7 @@ export function ServiceCard({
           ))}
         </ul>
         <a
-          href={BOOKING_URL}
-          target="_blank"
-          rel="noopener noreferrer"
+          href={href}
           className="group/link mt-6 inline-flex items-center gap-1 self-start font-semibold text-teal-700 underline-offset-4 hover:text-teal-800 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 rounded"
         >
           {t.services.explore}

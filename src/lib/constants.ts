@@ -35,13 +35,22 @@ export const COMPANIES: { name: string; logo: string }[] = [
 export const NAV_ITEMS = [
   { id: 'about', key: 'about' },
   { id: 'services', key: 'services' },
-  { id: 'pricing', key: 'pricing' },
   { id: 'how', key: 'how' },
   { id: 'faq', key: 'faq' },
 ] as const;
 
 export type NavKey = (typeof NAV_ITEMS)[number]['key'];
 
-// Secondary nav lists (mobile drawer + footer "Explore") omit Pricing; the desktop header keeps it.
-// The Pricing section itself stays on the page and is still reachable via /#pricing.
-export const SECONDARY_NAV_ITEMS = NAV_ITEMS.filter((item) => item.id !== 'pricing');
+// Pricing is intentionally absent from all nav lists; the section itself stays on the
+// page and is still reachable via /#pricing.
+export const SECONDARY_NAV_ITEMS = NAV_ITEMS;
+
+// Per-program detail screens (/services/<slug>). `key` indexes t.services.items;
+// `image` reuses the same photo as the home-page service card.
+export const SERVICE_PAGES = [
+  { slug: 'public-speaking', key: 'publicSpeaking', image: '/images/service-public-speaking.webp' },
+  { slug: 'cultural-adaptation', key: 'cultural', image: '/images/service-cultural.webp' },
+  { slug: 'interview-success', key: 'interview', image: '/images/service-interview.webp' },
+] as const;
+
+export type ServicePage = (typeof SERVICE_PAGES)[number];
