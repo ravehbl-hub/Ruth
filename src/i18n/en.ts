@@ -26,7 +26,7 @@ const en = {
     he: 'HE',
   },
   hero: {
-    eyebrow: 'For non-native English speakers',
+    eyebrow: 'For native and non-native English speakers',
     title: 'Turn fear into confidence — speak so your expertise finally lands.',
     subhead:
       'Personalized communication coaching that helps you speak authentically and naturally — on stage, on camera, and in interviews. In English and Spanish.',
@@ -34,10 +34,10 @@ const en = {
     getGuide: 'Get the free guide',
     microcopy: 'Free 20-min call · No pressure · EN/ES',
     photoAlt: 'Ruth Enid Gonzalez, communication coach, smiling',
-    chip: '14+ yrs coaching',
+    chip: '15+ yrs coaching',
   },
   trust: {
-    years: { value: '14+', label: 'Years of experience' },
+    years: { value: '15+', label: 'Years of experience' },
     nlp: { value: 'NLP', label: 'Certified practitioner' },
     languages: { value: '3', label: 'Languages spoken' },
     interpreter: { value: 'Simultaneous', label: 'Interpreter' },
@@ -48,8 +48,8 @@ const en = {
   about: {
     eyebrow: 'Meet your coach',
     title: "Hi, I'm Ruth Enid",
-    body: "Hello! I'm Ruth Enid. I help non-native English speakers gain confidence in public speaking. With over 14 years of experience teaching Cultural Quotient (CQ), a background in Neuro-Linguistic Programming (NLP), and experience teaching professionals both English and Spanish, I bring a rare blend of skill to every session. As a presenter, narrator, and simultaneous interpreter in three languages, I connect with people across cultures. I specialize in training individuals to speak authentically and naturally on stage or on camera — spoken and body language — and I support those preparing for job interviews and relocating to English- or Spanish-speaking countries.",
-    photoAlt: 'Ruth Enid Gonzalez teaching at a whiteboard',
+    body: "Hello! I'm Ruth Enid. I help non-native English speakers (and native ones too!) gain confidence in public speaking. With over 15 years of experience teaching Cultural Quotient (CQ), a background in Neuro-Linguistic Programming (NLP), and experience teaching professionals both English and Spanish, I bring a rare blend of skill to every session. As a presenter, narrator, and simultaneous interpreter in three languages, I connect with people across cultures. I specialize in training individuals to speak authentically and naturally on stage or on camera — spoken and body language — and I support those preparing for job interviews and relocating to English- or Spanish-speaking countries.",
+    photoAlt: 'Ruth Enid Gonzalez, communication coach, standing full-length portrait',
     chip: 'NLP certified',
   },
   services: {
@@ -192,7 +192,7 @@ const en = {
     submit: 'Send my details',
     mailtoNote:
       'This opens your own email app with the details filled in, ready to send. Nothing is sent from this page.',
-    success: 'Your email app should have opened. If it did not, email rggoruth@gmail.com directly.',
+    success: 'Your email app should have opened. If it did not, email ruthe@confidentcommunicatorclub.com directly.',
     mailSubject: 'Contact details from the website',
     mailIntro: 'Hi Ruth, I would like to get in touch. Here are my details:',
     fields: {
@@ -210,7 +210,7 @@ const en = {
     items: [
       {
         q: 'Do I need to speak English perfectly to start?',
-        a: 'Not at all. Coaching is designed for non-native speakers at many levels. We work from where you are and build real, usable confidence — accent and all.',
+        a: 'Not at all. Coaching is designed for speakers at every level, native and non-native alike. We work from where you are and build real, usable confidence — accent and all.',
       },
       {
         q: 'Can we work in Spanish?',
@@ -235,14 +235,14 @@ const en = {
     ],
   },
   companies: {
-    title: 'Companies that work with me',
+    title: "I've trained at",
   },
   footer: {
     promise:
-      'Premium, warm, credibility-first communication coaching for non-native English speakers — on stage, on camera, and in interviews.',
+      'Premium, warm, credibility-first communication coaching for native and non-native English speakers — on stage, on camera, and in interviews.',
     navTitle: 'Explore',
     contactTitle: 'Contact',
-    email: 'rggoruth@gmail.com',
+    email: 'ruthe@confidentcommunicatorclub.com',
     languageNote: 'Available in English · Disponible en Español',
     followTitle: 'Follow Ruth',
     instagram: 'Ruth on Instagram',

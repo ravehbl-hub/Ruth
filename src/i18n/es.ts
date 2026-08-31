@@ -28,7 +28,7 @@ const es: Dictionary = {
     he: 'HE',
   },
   hero: {
-    eyebrow: 'Para hablantes no nativos de inglés',
+    eyebrow: 'Para hablantes nativos y no nativos de inglés',
     title: 'Convierte el miedo en confianza y haz que tu talento por fin se note.',
     subhead:
       'Coaching de comunicación personalizado para que hables con autenticidad y naturalidad — en el escenario, frente a la cámara y en entrevistas. En inglés y español.',
@@ -36,10 +36,10 @@ const es: Dictionary = {
     getGuide: 'Descarga la guía gratis',
     microcopy: 'Llamada gratis de 20 min · Sin compromiso · EN/ES',
     photoAlt: 'Ruth Enid Gonzalez, coach de comunicación, sonriendo',
-    chip: '14+ años de coaching',
+    chip: '15+ años de coaching',
   },
   trust: {
-    years: { value: '14+', label: 'Años de experiencia' },
+    years: { value: '15+', label: 'Años de experiencia' },
     nlp: { value: 'PNL', label: 'Practicante certificada' },
     languages: { value: '3', label: 'Idiomas que habla' },
     interpreter: { value: 'Simultánea', label: 'Intérprete' },
@@ -50,8 +50,8 @@ const es: Dictionary = {
   about: {
     eyebrow: 'Conoce a tu coach',
     title: 'Hola, soy Ruth Enid',
-    body: '¡Hola! Soy Ruth Enid. Ayudo a hablantes no nativos de inglés a ganar confianza al hablar en público. Con más de 14 años de experiencia enseñando Cociente Cultural (CQ), formación en Programación Neurolingüística (PNL) y experiencia enseñando inglés y español a profesionales, aporto una combinación poco común a cada sesión. Como presentadora, narradora e intérprete simultánea en tres idiomas, conecto con personas de distintas culturas. Me especializo en preparar a las personas para hablar con autenticidad y naturalidad en el escenario o frente a la cámara —tanto con la voz como con el lenguaje corporal— y acompaño a quienes se preparan para entrevistas de trabajo o se mudan a países de habla inglesa o española.',
-    photoAlt: 'Ruth Enid Gonzalez enseñando frente a una pizarra',
+    body: '¡Hola! Soy Ruth Enid. Ayudo a hablantes no nativos de inglés (¡y también a los nativos!) a ganar confianza al hablar en público. Con más de 15 años de experiencia enseñando Cociente Cultural (CQ), formación en Programación Neurolingüística (PNL) y experiencia enseñando inglés y español a profesionales, aporto una combinación poco común a cada sesión. Como presentadora, narradora e intérprete simultánea en tres idiomas, conecto con personas de distintas culturas. Me especializo en preparar a las personas para hablar con autenticidad y naturalidad en el escenario o frente a la cámara —tanto con la voz como con el lenguaje corporal— y acompaño a quienes se preparan para entrevistas de trabajo o se mudan a países de habla inglesa o española.',
+    photoAlt: 'Ruth Enid Gonzalez, coach de comunicación, retrato de cuerpo entero',
     chip: 'Certificada en PNL',
   },
   services: {
@@ -195,7 +195,7 @@ const es: Dictionary = {
     mailtoNote:
       'Esto abre tu propia aplicación de correo con los datos ya completados, lista para enviar. Desde esta página no se envía nada.',
     success:
-      'Tu aplicación de correo debería haberse abierto. Si no fue así, escribe directamente a rggoruth@gmail.com.',
+      'Tu aplicación de correo debería haberse abierto. Si no fue así, escribe directamente a ruthe@confidentcommunicatorclub.com.',
     mailSubject: 'Datos de contacto desde el sitio web',
     mailIntro: 'Hola Ruth, me gustaría ponerme en contacto. Estos son mis datos:',
     fields: {
@@ -213,7 +213,7 @@ const es: Dictionary = {
     items: [
       {
         q: '¿Necesito hablar inglés perfecto para empezar?',
-        a: 'Para nada. El coaching está diseñado para hablantes no nativos de muchos niveles. Partimos de donde estás y construimos una confianza real y útil — con acento y todo.',
+        a: 'Para nada. El coaching está diseñado para hablantes de todos los niveles, nativos y no nativos. Partimos de donde estás y construimos una confianza real y útil — con acento y todo.',
       },
       {
         q: '¿Podemos trabajar en español?',
@@ -238,14 +238,14 @@ const es: Dictionary = {
     ],
   },
   companies: {
-    title: 'Empresas que trabajan conmigo',
+    title: 'He capacitado en',
   },
   footer: {
     promise:
-      'Coaching de comunicación premium, cercano y centrado en la credibilidad para hablantes no nativos de inglés — en el escenario, frente a la cámara y en entrevistas.',
+      'Coaching de comunicación premium, cercano y centrado en la credibilidad para hablantes nativos y no nativos de inglés — en el escenario, frente a la cámara y en entrevistas.',
     navTitle: 'Explorar',
     contactTitle: 'Contacto',
-    email: 'rggoruth@gmail.com',
+    email: 'ruthe@confidentcommunicatorclub.com',
     languageNote: 'Disponible en Español · Available in English',
     followTitle: 'Sigue a Ruth',
     instagram: 'Ruth en Instagram',

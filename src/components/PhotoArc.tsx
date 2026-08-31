@@ -8,6 +8,7 @@ export function PhotoArc({
   offset = 'right',
   focus = 'center',
   ratio = 'aspect-[4/5]',
+  cutout = false,
 }: {
   src: string;
   alt: string;
@@ -18,6 +19,9 @@ export function PhotoArc({
   focus?: 'center' | 'top';
   // Pass the source's own aspect ratio to show the whole photo with no crop and no letterboxing.
   ratio?: string;
+  // For alpha-channel cutouts: drops the card frame (a rounded ring around transparent pixels
+  // reads as a broken image) and shadows the silhouette instead of a rectangle.
+  cutout?: boolean;
 }) {
   const blobPosition =
     offset === 'right' ? 'right-[-16px] bottom-[-16px]' : 'left-[-16px] bottom-[-16px]';
@@ -30,14 +34,23 @@ export function PhotoArc({
         aria-hidden
         className={`absolute -z-10 h-[88%] w-[88%] rounded-[42%_58%_60%_40%/45%_45%_55%_55%] bg-gold-200 ${blobPosition}`}
       />
-      <img
-        src={src}
-        alt={alt}
-        loading="lazy"
-        className={`${ratio} w-full rounded-2xl object-cover shadow-lg ring-1 ring-white/60 ${
-          focus === 'top' ? 'object-top' : 'object-center'
-        }`}
-      />
+      {cutout ? (
+        <img
+          src={src}
+          alt={alt}
+          loading="lazy"
+          className="mx-auto max-h-[34rem] w-auto object-contain drop-shadow-2xl"
+        />
+      ) : (
+        <img
+          src={src}
+          alt={alt}
+          loading="lazy"
+          className={`${ratio} w-full rounded-2xl object-cover shadow-lg ring-1 ring-white/60 ${
+            focus === 'top' ? 'object-top' : 'object-center'
+          }`}
+        />
+      )}
       {chipLabel ? (
         <span
           className={`absolute ${chipPosition} inline-flex items-center gap-1.5 rounded-pill bg-white px-4 py-2 text-sm font-semibold text-teal-700 shadow-md`}

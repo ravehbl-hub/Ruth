@@ -16,12 +16,11 @@ export function About() {
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16">
           <Reveal>
             <PhotoArc
-              src="/images/ruth-teaching.webp"
+              src="/images/ruth-portrait.webp"
               alt={t.about.photoAlt}
               chipLabel={t.about.chip}
               offset="left"
-              // Source is 547x1155 — far taller than 4:5, so anchor the crop to keep her head in frame.
-              focus="top"
+              cutout
             />
           </Reveal>
           <Reveal delay={70}>

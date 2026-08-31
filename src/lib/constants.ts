@@ -8,8 +8,8 @@ export const SOCIALS = {
   linkedin: 'https://il.linkedin.com/in/ruth-enid-gonzalez-a84b6647',
 };
 
-// NOTE: confirm this email with Ruth — the old site obfuscated it.
-export const CONTACT_EMAIL = 'rggoruth@gmail.com';
+// Drives the footer link and the contact form's mailto target.
+export const CONTACT_EMAIL = 'ruthe@confidentcommunicatorclub.com';
 
 // Client logo bar. Company names are proper nouns and are NOT translated.
 //
