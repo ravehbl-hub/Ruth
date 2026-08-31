@@ -25,33 +25,39 @@ export function Hero() {
 
       <Container>
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
-          <div>
-            <p className="eyebrow mb-4">{t.hero.eyebrow}</p>
-            <h1
-              id="hero-title"
-              className="font-display font-semibold tracking-[-0.02em] text-ink"
-              style={{ fontSize: 'clamp(2.5rem, 6vw + 1rem, 4rem)', lineHeight: 1.08 }}
-            >
-              {t.hero.title}
-            </h1>
-            <p className="mt-5 max-w-[52ch] text-lg leading-relaxed text-slate md:text-xl">
-              {t.hero.subhead}
-            </p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <Button as="a" href="/contact">
-                {t.hero.bookCall}
-              </Button>
-              <Button as="a" href="/#lead-magnet" variant="ghost">
-                {t.hero.getGuide}
-              </Button>
+          {/* `contents` on mobile lets the two halves of the text column order themselves
+              around the photo (title above, the rest below); on lg it is one column again. */}
+          <div className="contents lg:block">
+            <div className="order-1">
+              <p className="eyebrow mb-4">{t.hero.eyebrow}</p>
+              <h1
+                id="hero-title"
+                className="font-display font-semibold tracking-[-0.02em] text-ink"
+                style={{ fontSize: 'clamp(2.5rem, 6vw + 1rem, 4rem)', lineHeight: 1.08 }}
+              >
+                {t.hero.title}
+              </h1>
             </div>
-            <p className="mt-5 flex items-center gap-2 text-sm text-muted">
-              <CheckIcon className="text-gold-500" width={18} height={18} />
-              {t.hero.microcopy}
-            </p>
+            <div className="order-3">
+              <p className="max-w-[52ch] text-lg leading-relaxed text-slate md:text-xl lg:mt-5">
+                {t.hero.subhead}
+              </p>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                <Button as="a" href="/contact">
+                  {t.hero.bookCall}
+                </Button>
+                <Button as="a" href="/#lead-magnet" variant="ghost">
+                  {t.hero.getGuide}
+                </Button>
+              </div>
+              <p className="mt-5 flex items-center gap-2 text-sm text-muted">
+                <CheckIcon className="text-gold-500" width={18} height={18} />
+                {t.hero.microcopy}
+              </p>
+            </div>
           </div>
 
-          <div className="order-first lg:order-last">
+          <div className="order-2 lg:order-last">
             <PhotoArc
               src="/images/ruth-headshot.webp"
               alt={t.hero.photoAlt}
